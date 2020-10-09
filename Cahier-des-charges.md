@@ -2,7 +2,7 @@
 
 Ce projet prend part au cours de développement web (module de 3ème année HE-Arc). A travers ce dernier, les étudiants réalisent un projet d'application web PHP (basé sur le framework Laravel).
 
-Le projet Toudoum fait également partie du cours de *Développement mobile*. A travers celui-ci, une application mobile (Android Kotlin) se base sur l'*API Toudoum* développé à travers ce projet.
+Le projet Toudoum fait également partie du cours de *Développement mobile*. A travers celui-ci, une application mobile (Android Kotlin) se base sur l'*API Toudoum* développé à travers ce projet web.
 
 # Buts du projet
 
