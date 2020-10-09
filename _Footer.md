@@ -1,0 +1,1 @@
+<p style="text-align: center">Made with :heart: by EG, JDSF, LF </p>
