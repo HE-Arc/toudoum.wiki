@@ -4,11 +4,11 @@ Ci-dessous se trouve un petit manuel utilisateur pour Toudoum.
 
 Diverses instructions pour créer un compte ou se connecter sur la plateforme Toudoum.
 
-## Créer un compte
+**Créer un compte**  
 
 - Se rendre sur [la page d'inscription](https://toudoum.srvz-webapp.he-arc.ch/#/SignUp) et créer un compte. Vous serez directement connecté une fois le compte créé.
 
-## Se connecter
+**Se connecter**  
 
 Afin de se connecter, il faut se rendre sur [la page adéquate](https://toudoum.srvz-webapp.he-arc.ch/#/Login).
 
