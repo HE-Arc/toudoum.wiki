@@ -64,3 +64,5 @@ Enfin, Toudoum dispose de deux thèmes. Il est possible de changer dynamiquement
 - Navigation de l'application
 
 Il s'agit d'un composant **switch**. S'il est actif, il s'agit du thème **sombre**, autrement le thème **clair** est utilisé.
+
+![Switch permettant de changer de thème](./img/switch.png)
