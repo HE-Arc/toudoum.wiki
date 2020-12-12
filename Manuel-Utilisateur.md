@@ -45,6 +45,17 @@ L'utilisateur a accès à toutes ses pages depuis le lien *My tasks* dans la nav
 
 ![Page des tâches](./img/screen-tasks.png)
 
+Lorsque l'on clique sur une tâche, on peut la modifier. Les champs suivants sont disponibles :
+
+- Titre,
+- Description
+- Priorité
+- Due Date
+
+La figure ci-dessous illustre la page permettant la modification d'une tâche.
+
+![Page tâche détaillée](./img/screen-task.png)
+
 ## Listes
 
 Chaque liste permettant l'ajout de données est agrémenté d'un bouton rouge en haut à droite, comme le montre l'image ci-dessous :
