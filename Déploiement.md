@@ -58,3 +58,47 @@ server {
 }
 
 ```
+
+**Adapter projet Laravel**  
+
+Il est nécessaire de modifier le fichier `config/database.php` et d'éditer la configuration **MySQL** comme suit :
+
+```php
+// ...
+'connections' => [
+    // ...
+    'mysql' => [
+        'driver' => 'mysql',
+        'host' => env('MYSQL_HOST', env('DB_HOST', 'localhost')),
+        'port' => env('MYSQL_PORT', env('DB_PORT', '3306')),
+        'database' => env('GROUPNAME', env('DB_DATABASE', 'forge')),
+        'username' => env('GROUPNAME', env('DB_USERNAME', 'forge')),
+        'password' => env('PASSWORD', env('DB_PASSWORD', '')),
+        'unix_socket' => env('DB_SOCKET', ''),
+        'charset' => 'utf8mb4',
+        'collation' => 'utf8mb4_unicode_ci',
+        'prefix' => '',
+        'prefix_indexes' => true,
+        'strict' => true,
+        'engine' => null,
+    ],
+    // ...
+],
+// ...
+```
+
+
+
+**Adapter projet VueJS**    
+
+Avant de compiler la webapp avec Webpack, il est nécessaire de changer la valeur de l'URL dans l'APIRequester, dans le fichier `/var/www/app/toudoum/toudoum/src/api/ApiRequester.ts`. Ainsi, le changement est le suivant :
+
+```ts
+// Ancienne ligne
+private URL: string = "http://localhost:8000/";
+
+// Nouvelle ligne
+private URL: string = "https://toudoum.srvz-webapp.he-arc.ch/";
+```
+
+Enfin, il convient de lancer la commande `npm run build` afin de compiler et mettre à disposition le bundle de la web application.
