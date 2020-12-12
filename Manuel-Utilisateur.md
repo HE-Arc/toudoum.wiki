@@ -37,5 +37,30 @@ Celle-ci contient toutes les tâches ainsi que les informations du workbook si c
 
 ## Tasks 
 
-todo ...
+L'utilisateur a accès à toutes ses pages depuis le lien *My tasks* dans la navigation de gauche. Il peut y apercevoir les tâches triées de la manière suivante :
 
+- Tâches du jour
+- Tâches de la semaine
+- Tâches futures
+
+![Page des tâches](./img/screen-tasks.png)
+
+## Listes
+
+Chaque liste permettant l'ajout de données est agrémenté d'un bouton rouge en haut à droite, comme le montre l'image ci-dessous :
+
+![Bouton permettant d'insérer des données](./img/list.png)
+
+Ce bouton ouvre une boîte de dialogue permettant d'insérer des données, comme illustré ci-dessous :
+
+![Boîte de dialogue](./img/dialog.png)
+
+## Thèmes
+
+Enfin, Toudoum dispose de deux thèmes. Il est possible de changer dynamiquement sur :
+
+- Page de Login,
+- Page de création de compte
+- Navigation de l'application
+
+Il s'agit d'un composant **switch**. S'il est actif, il s'agit du thème **sombre**, autrement le thème **clair** est utilisé.
